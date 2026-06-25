@@ -192,9 +192,9 @@ Open [http://localhost:3000](http://localhost:3000)
 **Competition:** [Zero Cup — 0G Labs](https://0g.ai/arena/zero-cup)  
 **Track:** AI-native app / agent built on the 0G ecosystem  
 **Prize Pool:** $17,000  
-**Team:** RememberMe CareGrid
+**Builder:** Manjunath (solo)
 
-**Why 0G?** Dementia care data is deeply private. Centralizing AI inference in a single cloud provider creates a single point of failure and a single point of privacy exposure. The 0G Compute Router distributes inference across decentralized GPU providers — the care companion runs without depending on any single company's servers. Similarly, 0G Storage gives care records a permanent, tamper-proof home that no hospital, company, or government can silently delete.
+**Why 0G?** Dementia care data is the most private data that exists. Centralizing AI inference in a single cloud provider creates a single point of failure and a single point of privacy exposure. The 0G Compute Router distributes inference across decentralized GPU providers — the care companion runs without depending on any single company's servers. Similarly, 0G Storage gives care records a permanent, tamper-proof home that no hospital, company, or government can silently delete.
 
 ---
 
