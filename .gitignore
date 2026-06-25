@@ -60,3 +60,9 @@ coverage/
 # ── Misc ──────────────────────────────────────────────────────────────────────
 *.pem
 .turbo/
+
+# ── Scratch / temp files ─────────────────────────────────────────────────────
+tmp/
+buildwithgemma4.md
+writeaboutgemma4.md
+code-snippets.md

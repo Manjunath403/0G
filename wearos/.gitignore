@@ -1,0 +1,16 @@
+# Android / WearOS build artifacts
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# Gradle
+.gradle/
+build/
+local.properties
+*.iml
+.idea/
+
+# Caches
+.cxx/
