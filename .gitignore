@@ -1,0 +1,62 @@
+# ── Dependencies ──────────────────────────────────────────────────────────────
+node_modules/
+.pnp
+.pnp.js
+
+# ── Build output ──────────────────────────────────────────────────────────────
+.next/
+out/
+dist/
+build/
+
+# ── Environment & secrets ─────────────────────────────────────────────────────
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+# Keep .env.example (safe template)
+
+# ── Logs ──────────────────────────────────────────────────────────────────────
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# ── OS / Editor ───────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+*.suo
+*.user
+
+# ── IDE ───────────────────────────────────────────────────────────────────────
+.vscode/settings.json
+.idea/
+
+# ── Dev environment artifacts (not app code) ─────────────────────────────────
+.venv-asr/
+.commandcode/
+
+# ── AI assistant scratch files (not app code) ─────────────────────────────────
+.antigravityignore
+
+# ── Unused legacy AI providers (kept locally, not shipped) ───────────────────
+# These files exist as reference/fallback but are not part of the 0G submission:
+src/lib/ai/provider.ts
+
+# ── Unconnected SDK implementation (kept locally, not wired) ─────────────────
+src/lib/zerog-storage-sdk.ts
+
+# ── TypeScript ────────────────────────────────────────────────────────────────
+*.tsbuildinfo
+next-env.d.ts
+
+# ── Testing ───────────────────────────────────────────────────────────────────
+coverage/
+.nyc_output/
+
+# ── Misc ──────────────────────────────────────────────────────────────────────
+*.pem
+.turbo/

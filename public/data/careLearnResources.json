@@ -1,0 +1,67 @@
+[
+  {
+    "id": "carelearn_wandering_001",
+    "title": "Dementia wandering safety",
+    "query": "dementia wandering safety caregiver",
+    "role": ["caregiver", "neighbour", "rwa", "asha"],
+    "use_case": "wandering",
+    "language": ["English", "Hindi", "Kannada"],
+    "source_url": "https://www.google.com/search?q=dementia%20wandering%20safety%20caregiver",
+    "summary": "Practical learning pack for safe, calm community response during wandering risk.",
+    "generated_training_card": "",
+    "quiz_questions": [],
+    "source_type": "gemma4_generated"
+  },
+  {
+    "id": "carelearn_communication_001",
+    "title": "Elderly care communication",
+    "query": "dementia elderly care communication",
+    "role": ["caregiver", "neighbour", "volunteer", "rwa"],
+    "use_case": "communication",
+    "language": ["English", "Hindi", "Kannada"],
+    "source_url": "https://www.google.com/search?q=dementia%20elderly%20care%20communication",
+    "summary": "Speak slowly, keep choices simple, avoid arguing, and preserve dignity.",
+    "generated_training_card": "",
+    "quiz_questions": [],
+    "source_type": "gemma4_generated"
+  },
+  {
+    "id": "carelearn_medication_001",
+    "title": "Medication routine support",
+    "query": "older adult medication adherence caregiver",
+    "role": ["caregiver", "pharmacy", "asha"],
+    "use_case": "medication",
+    "language": ["English", "Hindi"],
+    "source_url": "https://www.google.com/search?q=older%20adult%20medication%20adherence%20caregiver",
+    "summary": "Training pack for refill reminders, safe escalation, and caregiver confirmation.",
+    "generated_training_card": "",
+    "quiz_questions": [],
+    "source_type": "curated"
+  },
+  {
+    "id": "carelearn_stress_001",
+    "title": "Caregiver stress management",
+    "query": "caregiver stress dementia support",
+    "role": ["caregiver", "asha", "doctor"],
+    "use_case": "caregiver_stress",
+    "language": ["English", "Hindi", "Kannada"],
+    "source_url": "https://www.google.com/search?q=caregiver%20stress%20dementia%20support",
+    "summary": "Support topics for burnout signals, rest planning, and asking for help.",
+    "generated_training_card": "",
+    "quiz_questions": [],
+    "source_type": "gemma4_generated"
+  },
+  {
+    "id": "carelearn_community_001",
+    "title": "Community mental health support",
+    "query": "community mental health elderly support India",
+    "role": ["asha", "rwa", "volunteer", "neighbour"],
+    "use_case": "emergency",
+    "language": ["English", "Hindi", "Kannada"],
+    "source_url": "https://www.google.com/search?q=community%20mental%20health%20elderly%20support%20India",
+    "summary": "A local awareness pack for RWA, ASHA workers, and student volunteers.",
+    "generated_training_card": "",
+    "quiz_questions": [],
+    "source_type": "gemma4_generated"
+  }
+]
