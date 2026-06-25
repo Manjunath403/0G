@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useMemo } from "react";
-import L from "leaflet";
+import L from "leaflet/dist/leaflet.js";
 import { Circle, MapContainer, Marker, Popup, TileLayer, ZoomControl, useMap } from "react-leaflet";
 import { safePathPlaces } from "@/lib/safepath";
 import type { PlaceMemory } from "@/lib/types";
